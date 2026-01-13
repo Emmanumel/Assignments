@@ -1,0 +1,352 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header-container
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+header{
+    background-color: #5db4ee  /* Royal Blue */;
+}
+.navbar
+{
+    display: flex;
+    align-items: center;
+}
+.navbar a{
+
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+}
+.contact-btn{
+    color: black;
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: white;
+   
+}
+
+.contact-btn:hover{
+    background-color: #e0e0e0;
+    transition: 0.3s;
+}
+
+.logo
+{
+    color: white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-section{
+    height: 400px;
+    background-color: #5db4ee;
+    overflow: hidden;
+}
+
+.hero-text h2{
+    color: white;
+    font-size: 48px;
+    text-align: center;
+    padding-top: 100px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.orange
+{
+    display: flex;
+    justify-content: center;
+    
+  
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-text2 {
+    width: 60%;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.hero-text2 h1{
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: rgb(22, 21, 21);
+}
+
+.hero-text2 p{
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: rgb(54, 53, 53);
+    font-family: 'Arial', sans-serif;
+}
+
+.img img{
+    width: 100%;
+}
+
+.btn{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-bottom: 3px solid orange;
+    padding-bottom: 2px;
+    width: fit-content;
+    margin-left: 40%;
+}
+
+
+.hero-text2 .btn{
+    text-align: center;
+}  
+
+
+
+
+
+
+.services {
+    display: flex;
+    min-height: 80%;
+}
+
+.service {
+    flex: 1;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.service img {
+    max-width: 400px;
+
+}
+
+.service h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #0f3d3e;
+}
+
+.service p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #0f3d3e;
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+
+.design {
+    background-color: #9fe0d3;
+}
+
+.photography {
+    background-color: #00b6e8;
+}
+
+
+
+
+.testimony-text{
+    color: rgb(116, 116, 116);
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-family: 'Arial', sans-serif;
+    letter-spacing: 5px;
+
+}
+
+
+.testimonies{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+}
+
+.testimony{
+    max-width: 300px;
+    text-align: center;
+}
+
+.client-img img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.testimony img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.client-details h3{
+    font-size: 18px;
+    color: #0f3d3e;
+    margin-bottom: 5px;
+}
+
+.client-details p{
+    font-size: 14px;
+    color: #0f3d3e;
+}
+
+.gallery
+{
+ display: flex;
+
+}
+.gallery img{
+    padding-top: 100px;
+    width: 100%;
+    height: auto;
+}
+
+footer{
+    padding-top: 0px;
+    background-color: #0f3d3e;
+    color: white;
+    text-align: center;
+    padding: 50px;
+    font-family: 'Arial', sans-serif;
+}
+
+.footer p{
+    margin: 0;
+    font-size: 14px;
+}
+
+.footer-navbar a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+
+}
+
+.footer-navbar{
+    display: flex;
+    gap: 100px;
+    text-align: center;
+    justify-content: center;
+    padding: 30px;
+    letter-spacing: 2px;
+
+}
+
+.social-icons {
+    width: 30px;
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+    justify-content: center;
+    margin: auto;
+}
+
+.hamburger{
+    display: none;
+    cursor: pointer;
+}
+
+
+
+
+
+/*MY RESPONSIVENESS AND HUMBURGER DESIGN*/
+
+
+@media (max-width: 768px) {
+    .services {
+        flex-direction: column;
+    }
+
+    .testimonies {
+        flex-direction: column;
+        align-items: center;
+        gap: 100px;
+    }
+    .navbar{
+        display: none;
+    }
+
+    .hamburger{
+        display: block;
+
+
+    }
+
+
+
+
+
+
+    
+}
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-text {
+        padding: 40px;
+        text-align: center;
+    }
+
+    .btn {
+        margin: 0 auto;
+    }
+
+    .hamburger svg{
+        display: inline-block;
+        color: white;
+        font-size: 32px;
+        justify-content: center;
+    }
+}
+
+
+
+
+
+
+
+
+
